@@ -1,0 +1,7 @@
+[
+  {"model": "api.mahasiswa", "pk": 1, "fields": {"nama": "budi santoso", "jurusan": "Informatika", "ipk": 3.5}},
+  {"model": "api.mahasiswa", "pk": 2, "fields": {"nama": "siti aminah", "jurusan": "Sistem Informasi", "ipk": 3.2}},
+  {"model": "api.mahasiswa", "pk": 3, "fields": {"nama": "andi pratama", "jurusan": "Informatika", "ipk": 3.8}},
+  {"model": "api.mahasiswa", "pk": 4, "fields": {"nama": "Dewi lestari", "jurusan": "Teknik Industri", "ipk": 3.6}},
+  {"model": "api.mahasiswa", "pk": 5, "fields": {"nama": "rizki ramadhan", "jurusan": "Sistem Informasi", "ipk": 3.4}}
+]
