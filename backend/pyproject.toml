@@ -7,4 +7,5 @@ requires-python = ">=3.12"
 dependencies = [
     "django>=6.1.4",
     "djangorestframework>=3.18.3",
+    "gunicorn>=27.0.1",
 ]

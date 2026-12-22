@@ -1,0 +1,1 @@
+{"deploy":{"startCommand":"python manage.py migrate && python manage.py loaddata mahasiswa.json && gunicorn config.wsgi --bind 0.0.0.0:$PORT"}}
